@@ -1,16 +1,18 @@
 # 💰 Expense Tracker ML Dashboard
 
-## 📸 Dashboard Preview
+<p align="center">
+  <img src="outputs/Screenshot 2026-04-19 222737.png" width="45%" />
+  <img src="outputs/Screenshot 2026-04-19 222626.png" width="45%" />
+</p>
 
-![Dashboard](outputs/Screenshot 2026-04-19 222737.png)
+<p align="center">
+  <img src="outputs/Screenshot 2026-04-19 222442.png" width="45%" />
+  <img src="outputs/Screenshot 2026-04-19 222408.png" width="45%" />
+</p>
 
-![Dashboard](outputs/Screenshot 2026-04-19 222626.png)
-
-![Dashboard](outputs/Screenshot 2026-04-19 222442.png)
-
-![Dashboard](outputs/Screenshot 2026-04-19 222408.png)
-
-![Dashboard](outputs/Screenshot 2026-04-19 222047.png)
+<p align="center">
+  <img src="outputs/Screenshot 2026-04-19 222047.png" width="45%" />
+</p>
 
 ---
 
